@@ -48,11 +48,11 @@ A dataset is only as good as its definition of a valid example. This stage cover
 
 | Topic | Read | Practice |
 | --- | --- | --- |
-| What a training example is | [What is LLM fine-tuning?](https://www.tensortonic.com/projects/llm-finetuning/materials/what-is-fine-tuning) | |
-| Logging the moment of prediction | [Logging training examples](https://www.tensortonic.com/ml-design/logging) | |
-| Schemas and data contracts | | [ETL Schema Validation](https://www.tensortonic.com/problems/etl-schema-validation) |
-| Missing values | | [Impute Missing Values (mean/median)](https://www.tensortonic.com/problems/impute-missing), [Handle Missing Values](https://www.tensortonic.com/problems/pandas-handle-missing) |
-| Text normalization | | [Text Normalization](https://www.tensortonic.com/problems/nlp-text-normalization), [Remove Stopwords From a Token List](https://www.tensortonic.com/problems/remove-stopwords) |
+| What a training example is | [What is LLM fine-tuning?](https://www.tensortonic.com/projects/llm-finetuning/materials/what-is-fine-tuning?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | |
+| Logging the moment of prediction | [Logging training examples](https://www.tensortonic.com/ml-design/logging?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | |
+| Schemas and data contracts | | [ETL Schema Validation](https://www.tensortonic.com/problems/etl-schema-validation?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Missing values | | [Impute Missing Values (mean/median)](https://www.tensortonic.com/problems/impute-missing?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook), [Handle Missing Values](https://www.tensortonic.com/problems/pandas-handle-missing?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Text normalization | | [Text Normalization](https://www.tensortonic.com/problems/nlp-text-normalization?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook), [Remove Stopwords From a Token List](https://www.tensortonic.com/problems/remove-stopwords?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
 
 ## Stage 2: Cleaning and Profiling
 
@@ -60,13 +60,13 @@ Profiling tells you what the data actually looks like before you decide what to 
 
 | Topic | Read | Practice |
 | --- | --- | --- |
-| Descriptive profiling | [What are descriptive statistics?](https://www.tensortonic.com/ml-math/statistics/basic-statistics) | [Mean, Median and Mode](https://www.tensortonic.com/problems/mean-median-mode), [Percentiles / Quantiles](https://www.tensortonic.com/problems/percentiles) |
-| Outliers and robust scaling | | [Robust Scaling](https://www.tensortonic.com/problems/robust-scaling), [Winsorize Data by Percentile](https://www.tensortonic.com/problems/winsorization) |
-| Skewed distributions | | [Log Transform Features](https://www.tensortonic.com/problems/log-transform), [Skewness and Kurtosis](https://www.tensortonic.com/problems/probstat-skewness-kurtosis) |
-| Word and length counts | | [Word Count Dictionary](https://www.tensortonic.com/problems/word-count-dict) |
-| Tokenizer training | [How GPT pretraining prepares text](https://www.tensortonic.com/llm-internals/gpt-pretraining) | [Train a BPE Tokenizer From Scratch](https://www.tensortonic.com/problems/cs336-l01-train-byte-pair-encoding), [Apply Ranked BPE Merges](https://www.tensortonic.com/problems/cs336-l01-apply-bpe-merge-ranks) |
-| Perplexity filtering | [What is perplexity?](https://www.tensortonic.com/ml-math/information-theory/perplexity) | [Compute Conditional Perplexity](https://www.tensortonic.com/problems/cs336-l12-conditional-perplexity), [Perplexity Computation](https://www.tensortonic.com/problems/perplexity-computation) |
-| Entropy and diversity | [What is Shannon entropy?](https://www.tensortonic.com/ml-math/information-theory/shannon-entropy) | [Compute Entropy for a Node](https://www.tensortonic.com/problems/entropy-node) |
+| Descriptive profiling | [What are descriptive statistics?](https://www.tensortonic.com/ml-math/statistics/basic-statistics?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | [Mean, Median and Mode](https://www.tensortonic.com/problems/mean-median-mode?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook), [Percentiles / Quantiles](https://www.tensortonic.com/problems/percentiles?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Outliers and robust scaling | | [Robust Scaling](https://www.tensortonic.com/problems/robust-scaling?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook), [Winsorize Data by Percentile](https://www.tensortonic.com/problems/winsorization?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Skewed distributions | | [Log Transform Features](https://www.tensortonic.com/problems/log-transform?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook), [Skewness and Kurtosis](https://www.tensortonic.com/problems/probstat-skewness-kurtosis?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Word and length counts | | [Word Count Dictionary](https://www.tensortonic.com/problems/word-count-dict?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Tokenizer training | [How GPT pretraining prepares text](https://www.tensortonic.com/llm-internals/gpt-pretraining?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | [Train a BPE Tokenizer From Scratch](https://www.tensortonic.com/problems/cs336-l01-train-byte-pair-encoding?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook), [Apply Ranked BPE Merges](https://www.tensortonic.com/problems/cs336-l01-apply-bpe-merge-ranks?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Perplexity filtering | [What is perplexity?](https://www.tensortonic.com/ml-math/information-theory/perplexity?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | [Compute Conditional Perplexity](https://www.tensortonic.com/problems/cs336-l12-conditional-perplexity?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook), [Perplexity Computation](https://www.tensortonic.com/problems/perplexity-computation?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Entropy and diversity | [What is Shannon entropy?](https://www.tensortonic.com/ml-math/information-theory/shannon-entropy?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | [Compute Entropy for a Node](https://www.tensortonic.com/problems/entropy-node?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
 
 ## Stage 3: Deduplication
 
@@ -74,12 +74,12 @@ Duplicates waste compute, make a model memorise repeated text and quietly inflat
 
 | Topic | Read | Practice |
 | --- | --- | --- |
-| Exact deduplication | | [Perform Stable Exact Deduplication](https://www.tensortonic.com/problems/cs336-l14-stable-exact-deduplication), [ETL Deduplication](https://www.tensortonic.com/problems/etl-deduplication) |
-| Duplicates in tables | | [Drop Duplicates](https://www.tensortonic.com/problems/pandas-drop-duplicates), [ROW_NUMBER](https://www.tensortonic.com/problems/sql-row-number) |
-| Shingles and Jaccard similarity | | [Jaccard Similarity](https://www.tensortonic.com/problems/jaccard-similarity) |
-| MinHash signatures | | [Build Deterministic MinHash Signatures](https://www.tensortonic.com/problems/cs336-l14-minhash-signatures), [Text Deduplication (MinHash)](https://www.tensortonic.com/problems/nlp-text-deduplication-minhash) |
-| Bag-of-words and TF-IDF vectors | | [Bag-of-Words Vector](https://www.tensortonic.com/problems/bag-of-words), [TF-IDF Vectorizer](https://www.tensortonic.com/problems/tfidf-vectorizer) |
-| Embedding similarity | [Embeddings and similarity search](https://www.tensortonic.com/ml-design/embeddings) | [Cosine Similarity](https://www.tensortonic.com/problems/cosine-similarity) |
+| Exact deduplication | | [Perform Stable Exact Deduplication](https://www.tensortonic.com/problems/cs336-l14-stable-exact-deduplication?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook), [ETL Deduplication](https://www.tensortonic.com/problems/etl-deduplication?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Duplicates in tables | | [Drop Duplicates](https://www.tensortonic.com/problems/pandas-drop-duplicates?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook), [ROW_NUMBER](https://www.tensortonic.com/problems/sql-row-number?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Shingles and Jaccard similarity | | [Jaccard Similarity](https://www.tensortonic.com/problems/jaccard-similarity?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| MinHash signatures | | [Build Deterministic MinHash Signatures](https://www.tensortonic.com/problems/cs336-l14-minhash-signatures?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook), [Text Deduplication (MinHash)](https://www.tensortonic.com/problems/nlp-text-deduplication-minhash?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Bag-of-words and TF-IDF vectors | | [Bag-of-Words Vector](https://www.tensortonic.com/problems/bag-of-words?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook), [TF-IDF Vectorizer](https://www.tensortonic.com/problems/tfidf-vectorizer?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Embedding similarity | [Embeddings and similarity search](https://www.tensortonic.com/ml-design/embeddings?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | [Cosine Similarity](https://www.tensortonic.com/problems/cosine-similarity?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
 
 ## Stage 4: Splits, Sampling and Leakage
 
@@ -87,14 +87,14 @@ An evaluation is only honest if nothing from the test side reached training. Thi
 
 | Topic | Read | Practice |
 | --- | --- | --- |
-| Stratified splits | [Data splits and leakage](https://www.tensortonic.com/ml-design/leakage) | [Stratified Train/Test Split](https://www.tensortonic.com/problems/stratified-split) |
-| Cross-validation folds | | [K-Fold Split (Indices Only)](https://www.tensortonic.com/problems/kfold-split) |
-| Group leakage | [Data splits and leakage](https://www.tensortonic.com/ml-design/leakage) | |
-| Time-based splits | | [Time-Based Split with a Gap](https://www.tensortonic.com/problems/time-based-split-with-gap) |
-| Point-in-time correctness | [Feature stores and consistency](https://www.tensortonic.com/ml-design/feature-consistency) | [Point-in-Time Feature Join](https://www.tensortonic.com/problems/point-in-time-feature-join) |
-| Rare classes and sampling | [Rare events and class imbalance](https://www.tensortonic.com/ml-design/sampling) | [Stratified Sampling](https://www.tensortonic.com/problems/probstat-stratified-sampling) |
-| Data mixtures | [GPT pretraining](https://www.tensortonic.com/llm-internals/gpt-pretraining) | [Compute Temperature-Based Data Mixtures](https://www.tensortonic.com/problems/cs336-l14-temperature-data-mixture), [Extrapolate Data-Mixture Scaling Curves](https://www.tensortonic.com/problems/cs336-l09-data-mixture-extrapolation) |
-| Benchmark contamination | [Evaluating generated answers](https://www.tensortonic.com/ml-design/generative-evaluation) | |
+| Stratified splits | [Data splits and leakage](https://www.tensortonic.com/ml-design/leakage?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | [Stratified Train/Test Split](https://www.tensortonic.com/problems/stratified-split?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Cross-validation folds | | [K-Fold Split (Indices Only)](https://www.tensortonic.com/problems/kfold-split?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Group leakage | [Data splits and leakage](https://www.tensortonic.com/ml-design/leakage?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | |
+| Time-based splits | | [Time-Based Split with a Gap](https://www.tensortonic.com/problems/time-based-split-with-gap?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Point-in-time correctness | [Feature stores and consistency](https://www.tensortonic.com/ml-design/feature-consistency?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | [Point-in-Time Feature Join](https://www.tensortonic.com/problems/point-in-time-feature-join?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Rare classes and sampling | [Rare events and class imbalance](https://www.tensortonic.com/ml-design/sampling?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | [Stratified Sampling](https://www.tensortonic.com/problems/probstat-stratified-sampling?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Data mixtures | [GPT pretraining](https://www.tensortonic.com/llm-internals/gpt-pretraining?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | [Compute Temperature-Based Data Mixtures](https://www.tensortonic.com/problems/cs336-l14-temperature-data-mixture?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook), [Extrapolate Data-Mixture Scaling Curves](https://www.tensortonic.com/problems/cs336-l09-data-mixture-extrapolation?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Benchmark contamination | [Evaluating generated answers](https://www.tensortonic.com/ml-design/generative-evaluation?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | |
 
 ## Stage 5: Labels and Preference Data
 
@@ -102,15 +102,15 @@ Labels and preferences are the part of the dataset that people produce, so they 
 
 | Topic | Read | Practice |
 | --- | --- | --- |
-| Label definitions and delayed outcomes | [Labels and delayed outcomes](https://www.tensortonic.com/ml-design/labels) | |
-| Annotator agreement | | [Cohen's Kappa](https://www.tensortonic.com/problems/cohens-kappa) |
-| Auditing label errors | [Classification metrics and thresholds](https://www.tensortonic.com/ml-design/classification-metrics) | [Compute Confusion Matrix with Normalization](https://www.tensortonic.com/problems/confusion-matrix-norm) |
-| SFT examples and loss masks | [How to fine-tune an LLM](https://www.tensortonic.com/projects/llm-finetuning/materials/how-to-fine-tune) | [Build an Assistant-Only SFT Loss Mask](https://www.tensortonic.com/problems/cs336-l15-assistant-only-sft-mask) |
-| Preference pairs | [RLHF explained](https://www.tensortonic.com/llm-internals/rlhf) | [Canonicalize Pairwise Preference Data](https://www.tensortonic.com/problems/cs336-l15-canonical-preference-pairs), [Bradley-Terry Reward Model Loss](https://www.tensortonic.com/problems/rl-bradley-terry-reward-loss) |
-| Preference data for DPO | [DPO explained](https://www.tensortonic.com/llm-internals/dpo) | [Implement the DPO Loss](https://www.tensortonic.com/problems/cs336-l15-direct-preference-optimization-loss) |
-| Judge bias in labels | [Evaluating generated answers](https://www.tensortonic.com/ml-design/generative-evaluation) | [Remove Response-Length Bias from Judge Scores](https://www.tensortonic.com/problems/cs336-l12-judge-length-debiasing) |
-| Filtering synthetic data | | [BLEU Score](https://www.tensortonic.com/problems/bleu-score) |
-| Error analysis by slice | [Error analysis and evaluation slices](https://www.tensortonic.com/ml-design/error-analysis) | |
+| Label definitions and delayed outcomes | [Labels and delayed outcomes](https://www.tensortonic.com/ml-design/labels?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | |
+| Annotator agreement | | [Cohen's Kappa](https://www.tensortonic.com/problems/cohens-kappa?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Auditing label errors | [Classification metrics and thresholds](https://www.tensortonic.com/ml-design/classification-metrics?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | [Compute Confusion Matrix with Normalization](https://www.tensortonic.com/problems/confusion-matrix-norm?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| SFT examples and loss masks | [How to fine-tune an LLM](https://www.tensortonic.com/projects/llm-finetuning/materials/how-to-fine-tune?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | [Build an Assistant-Only SFT Loss Mask](https://www.tensortonic.com/problems/cs336-l15-assistant-only-sft-mask?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Preference pairs | [RLHF explained](https://www.tensortonic.com/llm-internals/rlhf?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | [Canonicalize Pairwise Preference Data](https://www.tensortonic.com/problems/cs336-l15-canonical-preference-pairs?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook), [Bradley-Terry Reward Model Loss](https://www.tensortonic.com/problems/rl-bradley-terry-reward-loss?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Preference data for DPO | [DPO explained](https://www.tensortonic.com/llm-internals/dpo?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | [Implement the DPO Loss](https://www.tensortonic.com/problems/cs336-l15-direct-preference-optimization-loss?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Judge bias in labels | [Evaluating generated answers](https://www.tensortonic.com/ml-design/generative-evaluation?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | [Remove Response-Length Bias from Judge Scores](https://www.tensortonic.com/problems/cs336-l12-judge-length-debiasing?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Filtering synthetic data | | [BLEU Score](https://www.tensortonic.com/problems/bleu-score?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Error analysis by slice | [Error analysis and evaluation slices](https://www.tensortonic.com/ml-design/error-analysis?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | |
 
 ## Stage 6: Versioning, Drift and Release Gates
 
@@ -118,20 +118,20 @@ A dataset changes every time a source, a filter or a split rule changes, and eac
 
 | Topic | Read | Practice |
 | --- | --- | --- |
-| Lineage and versioning | [Training pipelines and versioning](https://www.tensortonic.com/ml-design/training) | [ETL Dependency Orchestration](https://www.tensortonic.com/problems/etl-dependency-orchestration) |
-| Distribution drift | [Monitoring and drift](https://www.tensortonic.com/ml-design/monitoring) | [Data Drift Detection](https://www.tensortonic.com/problems/data-drift-detection), [Chi-Square Test](https://www.tensortonic.com/problems/chi2-independence) |
-| Histograms for comparison | | [Binning](https://www.tensortonic.com/problems/binning) |
-| Train-serving skew | [Feature stores and consistency](https://www.tensortonic.com/ml-design/feature-consistency) | [Detect Train-Serving Skew](https://www.tensortonic.com/problems/train-serving-skew) |
-| Choosing quality metrics | | [Monitoring Metrics Selection](https://www.tensortonic.com/problems/monitoring-metrics-selection) |
-| Retraining triggers | [When and how to retrain](https://www.tensortonic.com/ml-design/retraining) | [Retraining Trigger Design](https://www.tensortonic.com/problems/retraining-trigger-design) |
-| Release gates and shadow evaluation | [A/B testing and safe rollout](https://www.tensortonic.com/ml-design/experiments) | [Shadow Deployment Evaluation](https://www.tensortonic.com/problems/shadow-deployment-evaluation) |
-| Feedback loops | [Feedback loops and exposure bias](https://www.tensortonic.com/ml-design/feedback-loops) | |
+| Lineage and versioning | [Training pipelines and versioning](https://www.tensortonic.com/ml-design/training?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | [ETL Dependency Orchestration](https://www.tensortonic.com/problems/etl-dependency-orchestration?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Distribution drift | [Monitoring and drift](https://www.tensortonic.com/ml-design/monitoring?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | [Data Drift Detection](https://www.tensortonic.com/problems/data-drift-detection?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook), [Chi-Square Test](https://www.tensortonic.com/problems/chi2-independence?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Histograms for comparison | | [Binning](https://www.tensortonic.com/problems/binning?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Train-serving skew | [Feature stores and consistency](https://www.tensortonic.com/ml-design/feature-consistency?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | [Detect Train-Serving Skew](https://www.tensortonic.com/problems/train-serving-skew?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Choosing quality metrics | | [Monitoring Metrics Selection](https://www.tensortonic.com/problems/monitoring-metrics-selection?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Retraining triggers | [When and how to retrain](https://www.tensortonic.com/ml-design/retraining?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | [Retraining Trigger Design](https://www.tensortonic.com/problems/retraining-trigger-design?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Release gates and shadow evaluation | [A/B testing and safe rollout](https://www.tensortonic.com/ml-design/experiments?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | [Shadow Deployment Evaluation](https://www.tensortonic.com/problems/shadow-deployment-evaluation?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) |
+| Feedback loops | [Feedback loops and exposure bias](https://www.tensortonic.com/ml-design/feedback-loops?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) | |
 
 ## What's next
 
-Once these checks feel familiar, use them on a real training run. The [fine-tuning project](https://www.tensortonic.com/projects/llm-finetuning/qwen3-medical-qa) walks through preparing data and training an adapter, the [DPO project](https://www.tensortonic.com/projects/dpo-from-scratch) builds on preference pairs, and the [Build LLM from Scratch study plan](https://www.tensortonic.com/study-plans/language-modeling-from-scratch) covers tokenization, deduplication and data mixtures alongside the rest of the training stack.
+Once these checks feel familiar, use them on a real training run. The [fine-tuning project](https://www.tensortonic.com/projects/llm-finetuning/qwen3-medical-qa?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) walks through preparing data and training an adapter, the [DPO project](https://www.tensortonic.com/projects/dpo-from-scratch?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) builds on preference pairs, and the [Build LLM from Scratch study plan](https://www.tensortonic.com/study-plans/language-modeling-from-scratch?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) covers tokenization, deduplication and data mixtures alongside the rest of the training stack.
 
-When your dataset is ready, the [How to Fine-Tune an LLM](https://www.tensortonic.com/guides/how-to-fine-tune-an-llm) guide explains how to train a model on it, and the [Build a RAG System from Scratch](https://www.tensortonic.com/guides/build-a-rag-system-from-scratch) guide explains how to give a model access to a document collection through retrieval.
+When your dataset is ready, the [How to Fine-Tune an LLM](https://www.tensortonic.com/guides/how-to-fine-tune-an-llm?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) guide explains how to train a model on it, and the [Build a RAG System from Scratch](https://www.tensortonic.com/guides/build-a-rag-system-from-scratch?utm_source=github&utm_medium=official&utm_campaign=llm-data-engineering-playbook) guide explains how to give a model access to a document collection through retrieval.
 
 ## License
 
